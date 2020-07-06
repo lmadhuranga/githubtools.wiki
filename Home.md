@@ -1,6 +1,4 @@
-# Step of the git 
-*  Create an issue
-*  Get issue id and
-*  create a branch for it
-*  convert issue to pull request
-*  complete the task merge to master
+# Step of the git process
+*  Create an issue 🐛 
+*  Create a branch for issue 🐛  using issue id 🆔 
+*  🔚  end of the task 👍  convert  issue to pull request and merge to master 💯 
